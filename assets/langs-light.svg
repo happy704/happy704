@@ -7,16 +7,16 @@
 
 </style>
 <rect x="0.5" y="0.5" width="839" height="99" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-<rect class="fade" style="animation-delay:0.00s" x="28.0" y="30" width="466.4" height="8" rx="4" fill="#3178c6"/>
-<rect class="fade" style="animation-delay:0.06s" x="497.4" y="30" width="143.8" height="8" rx="4" fill="#00ADD8"/>
-<rect class="fade" style="animation-delay:0.12s" x="644.1" y="30" width="93.4" height="8" rx="4" fill="#3572A5"/>
-<rect class="fade" style="animation-delay:0.18s" x="740.5" y="30" width="41.6" height="8" rx="4" fill="#f1e05a"/>
+<rect class="fade" style="animation-delay:0.00s" x="28.0" y="30" width="465.6" height="8" rx="4" fill="#3178c6"/>
+<rect class="fade" style="animation-delay:0.06s" x="496.6" y="30" width="143.5" height="8" rx="4" fill="#00ADD8"/>
+<rect class="fade" style="animation-delay:0.12s" x="643.1" y="30" width="94.5" height="8" rx="4" fill="#3572A5"/>
+<rect class="fade" style="animation-delay:0.18s" x="740.6" y="30" width="41.6" height="8" rx="4" fill="#f1e05a"/>
 <rect class="fade" style="animation-delay:0.24s" x="785.2" y="30" width="8.2" height="8" rx="4" fill="#e34c26"/>
 <rect class="fade" style="animation-delay:0.30s" x="796.4" y="30" width="4.4" height="8" rx="4" fill="#89e051"/>
 <rect class="fade" style="animation-delay:0.36s" x="803.8" y="30" width="8.2" height="8" rx="4" fill="#818b98"/>
-<g class="fade" style="animation-delay:0.30s"><circle cx="32.0" cy="70" r="4" fill="#3178c6"/><text x="42.0" y="74" class="s dim" font-size="12.5">typescript 60.9%</text></g>
-<g class="fade" style="animation-delay:0.36s"><circle cx="184.0" cy="70" r="4" fill="#00ADD8"/><text x="194.0" y="74" class="s dim" font-size="12.5">go 18.8%</text></g>
-<g class="fade" style="animation-delay:0.42s"><circle cx="280.0" cy="70" r="4" fill="#3572A5"/><text x="290.0" y="74" class="s dim" font-size="12.5">python 12.2%</text></g>
+<g class="fade" style="animation-delay:0.30s"><circle cx="32.0" cy="70" r="4" fill="#3178c6"/><text x="42.0" y="74" class="s dim" font-size="12.5">typescript 60.8%</text></g>
+<g class="fade" style="animation-delay:0.36s"><circle cx="184.0" cy="70" r="4" fill="#00ADD8"/><text x="194.0" y="74" class="s dim" font-size="12.5">go 18.7%</text></g>
+<g class="fade" style="animation-delay:0.42s"><circle cx="280.0" cy="70" r="4" fill="#3572A5"/><text x="290.0" y="74" class="s dim" font-size="12.5">python 12.3%</text></g>
 <g class="fade" style="animation-delay:0.48s"><circle cx="404.0" cy="70" r="4" fill="#f1e05a"/><text x="414.0" y="74" class="s dim" font-size="12.5">javascript 5.4%</text></g>
 <g class="fade" style="animation-delay:0.54s"><circle cx="549.0" cy="70" r="4" fill="#e34c26"/><text x="559.0" y="74" class="s dim" font-size="12.5">html 1.1%</text></g>
 <g class="fade" style="animation-delay:0.60s"><circle cx="652.0" cy="70" r="4" fill="#89e051"/><text x="662.0" y="74" class="s dim" font-size="12.5">shell 0.6%</text></g>
