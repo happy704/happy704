@@ -380,7 +380,8 @@
 <rect class="fade" style="animation-delay:0.874s" x="778.5" y="124" width="11" height="11" rx="2.5" fill="#e2d8ff"><title>2026-11-29: 8</title></rect>
 <rect class="fade" style="animation-delay:0.874s" x="778.5" y="138" width="11" height="11" rx="2.5" fill="#eff2f5"><title>2026-11-30: 0</title></rect>
 <rect class="fade" style="animation-delay:0.874s" x="778.5" y="152" width="11" height="11" rx="2.5" fill="#eff2f5"><title>2026-12-01: 0</title></rect>
-<text x="50.5" y="240" class="m faint" font-size="11">last 12 months · updated dec 01, 2026</text>
+<rect class="fade" style="animation-delay:0.874s" x="778.5" y="166" width="11" height="11" rx="2.5" fill="#eff2f5"><title>2026-12-02: 0</title></rect>
+<text x="50.5" y="240" class="m faint" font-size="11">last 12 months · updated dec 02, 2026</text>
 <text x="677.5" y="240" class="m faint" font-size="11" text-anchor="end">less</text>
 <rect x="685.5" y="230" width="11" height="11" rx="2.5" fill="#eff2f5"/>
 <rect x="699.5" y="230" width="11" height="11" rx="2.5" fill="#e2d8ff"/>
